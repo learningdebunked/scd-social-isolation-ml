@@ -12,13 +12,14 @@ PASS conditions:
 import re, sys, yaml
 from pathlib import Path
 
-MANUSCRIPT = Path("/home/sandbox/manuscript/loneliness_scd_manuscript.tex")
-EV         = Path("/home/sandbox/manuscript/external_values.yaml")
-VENUE      = Path("/home/sandbox/manuscript/venue.yaml")
+BASE = Path(__file__).resolve().parent
+MANUSCRIPT = BASE / "loneliness_scd_manuscript.tex"
+EV         = BASE / "external_values.yaml"
+VENUE      = BASE / "venue.yaml"
 
-tex  = MANUSCRIPT.read_text()
-ev   = yaml.safe_load(EV.read_text())
-ven  = yaml.safe_load(VENUE.read_text())
+tex  = MANUSCRIPT.read_text(encoding="utf-8")
+ev   = yaml.safe_load(EV.read_text(encoding="utf-8"))
+ven  = yaml.safe_load(VENUE.read_text(encoding="utf-8"))
 
 failures = []
 warnings = []
