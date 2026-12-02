@@ -270,7 +270,7 @@ Expected output:
 
 | File | Rows | SCD prevalence |
 |------|------|----------------|
-| `brfss2023.parquet` | 121,970 | 16.5% |
+| `brfss2023.parquet` | 121,970 | 16.9%|
 | `brfss2024.parquet` | 70,597 | 17.0% |
 
 #### Step 3 — Build features
